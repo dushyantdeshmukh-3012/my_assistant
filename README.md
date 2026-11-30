@@ -202,3 +202,10 @@ When you give this command, the assistant reads whatever is written on the inner
 - **Command:** `Offline` / `Exit` / `Stop assistant`
 
 Any of these three commands will work. They put the assistant to sleep so it no longer listens or performs actions.
+
+<br>
+<br>
+
+## 5) Final Note
+
+This project was created to fulfill an academic requirement for my university as my final year project submitted to my college. It was built using a vibe coding approach, with the coding done by Gemini AI. The project was tested repeatedly and refined over time to add and improve features. Thank you for reading.
