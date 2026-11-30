@@ -5,11 +5,13 @@ import pyautogui
 
 # --- YOUR CONTACT BOOK ---
 contacts = {
-    #Enter the name of the persons in your contact list along with their WhatsApp numbers as shown below.
+    # Enter the names of the persons in your contact list along with their WhatsApp numbers as shown below.
+    # Names should be in lowercase.
+    # The name in the dictionary does not necessarily have to match the name saved on your phone.
 
-    "Mom":"9845XXXXXX",
-    "Jack":"7344XXXXXX",
-    "Shawn":"8876XXXXXX"
+    "mom": "9845XXXXXX",
+    "jack": "7344XXXXXX",
+    "shawn": "8876XXXXXX"
 
 }
 
